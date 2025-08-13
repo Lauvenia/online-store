@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous" />
+
+  <style>
+    .product-img {
+      transition: transform 0.3s ease, filter 0.3s ease;
+    }
+
+    .product-img:hover {
+      transform: scale(0.9);
+      filter: brightness(0.9) contrast(0.9);
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    footer {
+      display: flex;
+      justify-content: center;
+      padding: 5px;
+      background-color: #45a1ff;
+      color: #fff;
+    }
+
+    .btn {
+      padding: 5px 15px;
+      margin: 5px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>My Shop Products</h1>
+
+  <!--using Bootstrap classes to create a responsive grid layout-->
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+
+    <!--Creating 10 cards-->
+    <div class="col">
+      <div class="card h-100">
+        <img class="card-img-top img-fluid product-img"
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSartklrQwfdX3XB79GprRrzt9JMHwCZHw4w&s"
+          alt="ladies boots image cap" />
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Women's flips</h5>
+          <p class="card-text">R100</p>
+          <button class="btn btn-primary w-100">Buy Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card h-100">
+        <img class="card-img-top img-fluid product-img"
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-pTghDlReJ6arinTTsmsHZCvTetk4MbpTKg&s"
+          alt="ladies boots image cap" />
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Sandels for women</h5>
+          <p class="card-text">R200</p>
+          <button class="btn btn-primary w-100">Buy Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card h-100">
+        <img class="card-img-top img-fluid product-img"
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi9PvEM_O3EEChWPibgfwuunOtqndTYIjiTA&s"
+          alt="ladies boots image cap" />
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Ladies floppers</h5>
+          <p class="card-text">R450</p>
+          <button class="btn btn-primary w-100">Buy Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card h-100">
+        <img class="card-img-top img-fluid product-img"
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1DHUvJOiBGs-u1DooFA3YezSdFeRbkp5-uA&s"
+          alt="ladies boots image cap" />
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Crocs</h5>
+          <p class="card-text">R1000</p>
+          <button class="btn btn-primary w-100">Buy Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card h-100">
+        <img class="card-img-top img-fluid product-img"
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZXb4sk8eYHtcA0Jb9a3teGgfRA40ynru9sA&s"
+          alt="ladies boots image cap" />
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Wages for women</h5>
+          <p class="card-text">R450</p>
+          <button class="btn btn-primary w-100">Buy Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card h-100">
+        <img class="card-img-top img-fluid product-img"
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjN7BvZLXG4IsOX8L-b5HJWU5Ry-C1jl28Fw&s"
+          alt="ladies boots image cap" />
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Stilletos for women</h5>
+          <p class="card-text">R450</p>
+          <button class="btn btn-primary w-100">Buy Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card h-100">
+        <img class="card-img-top img-fluid product-img"
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmLWXHb9nijj8njdGKSR60ktlcZpPQFp7okQ&s"
+          alt="ladies boots image cap" />
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Ladies heels</h5>
+          <p class="card-text">R600</p>
+          <button class="btn btn-primary w-100">Buy Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card h-100">
+        <img class="card-img-top img-fluid product-img"
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuJsc0ceU0B_g6ADlDGNs3LynFZcsps-9lyg&s"
+          alt="ladies boots image cap" />
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Classic heels</h5>
+          <p class="card-text">R500</p>
+          <button class="btn btn-primary w-100">Buy Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card h-100">
+        <img class="card-img-top img-fluid product-img"
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTUsJ2KwSXMpfGx248Qb5nQE0Cj7eSoFAWRg&s"
+          alt="ladies boots image cap" />
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Ankle Boots</h5>
+          <p class="card-text">R450</p>
+          <button class="btn btn-primary w-100">Buy Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card h-100">
+        <img class="card-img-top img-fluid product-img"
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEQ21DKfgcrAEoHEticjxj77PD0XJHnA5IJA&s"
+          alt="ladies boots image cap" />
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">High heel Boots</h5>
+          <p class="card-text">R300</p>
+          <button class="btn btn-primary w-100">Buy Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--Creating a footer that contains a logo and form -->
+  <footer class="bg-dark text-white py-4 mt-5">
+    <div class="container">
+      <div class="row align-items-center">
+
+        <div class="col-md-4 mb-3 mb-md-0 text-center text-md-start">
+          <img class="img-fluid"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzVf0T_KlFDHEbbksDdb7ja9u_bWDEr_QgQQ&s"
+            alt="Logo">
+        </div>
+
+        <div class="col-md-8">
+          <!-- Horizontal Form -->
+          <form>
+            <div class="row">
+              <div class="col-md-6 mb-3 align-items-center">
+                <label for="fullname" class="col-sm-2 col-form-label">Full name:</label>
+                <div class="col-sm-10">
+                  <input type="text" class="form-control" id="fullname" placeholder="Name and Surname">
+                </div>
+              </div>
+          
+              <div class="col-md-6 mb-3 align-items-center">
+                <label for="email" class="col-sm-2 col-form-label">Email address:</label>
+                <div class="col-sm-10">
+                  <input type="email" class="form-control" id="email" placeholder="Enter email">
+                </div>
+              </div>
+            </div>
+            <button class="btn btn-secondary btn-custom-small" type="submit">Submit</button>
+          </form>
+        </div>        
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
